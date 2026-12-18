@@ -1,6 +1,6 @@
-<img src="./orbit.svg" width="100%" alt="Linova · Lin100101 · Software Engineering">
+<img src="./orbit.svg" width="100%" alt="Ameagari · Lin100101 · Software Engineering">
 
-你好，我是 **Linova**，一名软件工程专业的学生。我喜欢在自己的电脑上训练小模型，也写工具帮自己整理学习笔记。
+你好，我是 **Ameagari**，一名软件工程专业的学生。我喜欢在自己的电脑上训练小模型，也写工具帮自己整理学习笔记。
 
 <img src="./assets/tools.svg" width="490" alt="常用工具：Python、PyTorch、C++、Linux、Git">
 

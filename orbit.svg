@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-<title>Linova · Software Engineering</title>
+<title>Ameagari · Software Engineering</title>
 <desc>A ringed planet rises above layers of indigo mountains under a starry sky.</desc>
 <style>
 @media (prefers-reduced-motion: no-preference) {
@@ -57,6 +57,6 @@
 <g font-family="Arial, Helvetica, sans-serif">
 <path d="M65 75l10 9-10 9M82 93h15" stroke="#78e9fd" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="111" y="92" fill="#9dd9ff" font-size="24" font-family="Consolas, monospace" letter-spacing="1">Lin100101</text>
-<text x="59" y="172" font-weight="bold" font-size="70" letter-spacing="-2" fill="#f8fbff">Linova</text>
+<text x="59" y="172" font-weight="bold" font-size="70" letter-spacing="-2" fill="#f8fbff">Ameagari</text>
 <text x="64" y="219" font-size="26" fill="#c1cff9">Software Engineering</text>
 </g></g></svg>
