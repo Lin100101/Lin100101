@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+<title>书桌上放着红色的书，窗台上放着蓝色的书。</title>
+<defs>
+ <clipPath id="room"><rect width="1000" height="230" rx="18"/></clipPath>
+ <linearGradient id="wall" x2="1" y2=".3"><stop stop-color="#30284f"/><stop offset=".68" stop-color="#302e69"/><stop offset="1" stop-color="#171937"/></linearGradient>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#292765"/><stop offset=".58" stop-color="#6461cf"/><stop offset="1" stop-color="#ef9ed4"/></linearGradient>
+ <linearGradient id="wood" x2="0.97" y2="0"><stop stop-color="#a86c74"/><stop offset=".38" stop-color="#ffc08c"/><stop offset="1" stop-color="#885683"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffcb8a" stop-opacity=".68"/><stop offset="1" stop-color="#ff9158" stop-opacity="0"/></radialGradient>
+ <linearGradient id="beam" x1=".35" y1=".05" x2=".57" y2=".96"><stop stop-color="#ffe3a8" stop-opacity=".4"/><stop offset="1" stop-color="#ffb461" stop-opacity=".04"/></linearGradient>
+ <path id="star" d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6" fill="#fffada"/>
+ <g id="book">
+  <path d="M0 0H150L174-19H24Z" fill="currentColor"/><path d="M0 0h150v22H0q-13-11 0-22" fill="currentColor"/>
+  <path d="M150 0l24-19V3l-24 19Z" fill="currentColor"/>
+  <path d="M0 0h150v22H0q-13-11 0-22" opacity=".24" fill="#280a42"/>
+  <path d="M150 4l21-17V1l-21 17Z" fill="#fff1d7"/>
+  <path d="M2 1h147" stroke="white" opacity=".5" stroke-width="2"/>
+  <path d="M13 4v14m6-14v14m110-14v14m6-14v14" stroke="#ffe7bb" stroke-width="2"/>
+  <path d="M52 10h44" stroke="#ffe7bc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M38-13h68" stroke="#fff" stroke-width="2" opacity=".5"/>
+ </g>
+</defs>
+<g clip-path="url(#room)">
+<rect width="1000" height="230" fill="url(#wall)"/>
+<path d="M520 0h38v230h-38z" fill="#242045"/>
+<path d="M580 0h374v150H580z" fill="#17183d"/>
+<path d="M594 0h346v136H594z" fill="url(#night)"/>
+<circle cx="839" cy="45" r="29" fill="#d6d2ff" opacity=".15"/>
+<circle cx="839" cy="45" r="21" fill="#fff5d9"/>
+<g fill="#f6efff"><circle cx="733" cy="37" r="2"/><circle cx="815" cy="89" r="1.5"/><circle cx="665" cy="16" r="1.2"/><circle cx="693" cy="85" r="1.8"/><circle cx="913" cy="27" r="1.4"/><circle cx="800" cy="23" r="1.5"/><circle cx="622" cy="60" r="1.5"/><circle cx="879" cy="68" r="1.5"/></g>
+<use href="#star" x="650" y="46"/><use href="#star" x="901" y="46"/><use href="#star" x="786" y="62"/><use href="#star" x="698" y="24"/>
+<path d="M594 112l57-34 52 30 42-14 24 8 33-10 38 18 57-37 43 15v50H594" fill="#4c468d"/>
+<path d="M594 102l33 5 24 15 100-14 55 18 79-24 25 4 30-15v48H594" fill="#302e6e"/>
+<path d="M755 0h12v140h-12zM594 132h346v6H594z" fill="#1c204a"/>
+<path d="M584 137h369l24 15H557Z" fill="#c7b3ff"/>
+<path d="M557 152h420v10H557z" fill="#8275bc"/>
+<path d="M572 162h388v10H572z" fill="#181a3a"/>
+<ellipse cx="728" cy="147" rx="102" ry="4" fill="#35226a" opacity=".42"/>
+<use href="#book" transform="translate(644 127) scale(.92)" color="#1784ff"/>
+<g transform="translate(889 120)">
+<path d="M0 5Q-48-16-41-39Q-16-39 0 5" fill="#39bca6"/>
+<path d="M0 3Q-19-45-2-60Q15-34 0 3" fill="#7be6c3"/>
+<path d="M3 5Q5-32 35-35Q31-4 3 5" fill="#49a7ab"/>
+<path d="M-19 0h38l-5 27h-28z" fill="#eea596"/>
+<rect x="-22" y="-3" width="44" height="8" rx="2" fill="#ffccab"/>
+</g>
+<path d="M-10 162H512l68 43H-10" fill="url(#wood)"/>
+<path d="M0 204H580v14H0z" fill="#744561"/><path d="M0 218H565v12H0z" fill="#231c3e"/>
+<path d="M0 205H580" stroke="#ffc399" stroke-width="3"/>
+<ellipse cx="202" cy="111" rx="224" ry="188" fill="url(#light)"/>
+<path d="M156 64L92 176L370 191L195 50Z" fill="url(#beam)"/>
+<g transform="translate(330 30)">
+<path d="M74 91h28v39l25 9H46l28-9z" fill="#191934"/>
+<rect width="174" height="108" rx="8" fill="#151934" stroke="#aca3de" stroke-width="3"/>
+<rect x="8" y="8" width="158" height="88" rx="3" fill="#21264d"/>
+<g stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M21 24l7 6-7 6m14 0h9" stroke="#81ebff" stroke-width="3"/>
+<path d="M22 52h26m38 0h32M36 78h32" stroke="#b99dff"/>
+<path d="M57 52h17M37 65h14m33 13h16" stroke="#ffa788"/>
+<path d="M64 65h60" stroke="#74dadc"/>
+</g><circle cx="87" cy="102" r="2" fill="#8eeec3"/>
+</g>
+<path d="M338 174h141l26 14H351Z" fill="#29284d"/>
+<path d="M351 188h154v4H351Z" fill="#5c5084"/>
+<path d="M357 178H475M365 183H485" stroke="#9992bc" stroke-width="2" stroke-dasharray="7 3"/>
+<g stroke="#25213d" stroke-width="10" fill="none" stroke-linejoin="round">
+<path d="M89 166L46 67L147 24L165 43"/>
+<circle cx="46" cy="67" r="8" fill="#ffb764"/></g>
+<path d="M43 174q0-16 45-16t45 16v5H43Z" fill="#332843"/>
+<g transform="translate(166 43) rotate(-28)">
+<circle cy="21" r="18" fill="#fff4c3"/>
+<path d="M-39 20Q-34-15 0-15T39 20" fill="#ffad53"/>
+<rect x="-42" y="17" width="84" height="7" rx="3" fill="#ffe2a2"/></g>
+<ellipse cx="229" cy="194" rx="105" ry="5" fill="#7a3142" opacity=".42"/>
+<use href="#book" transform="translate(146 173)" color="#ff383e"/>
+</g></svg>
