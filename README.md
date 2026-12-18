@@ -1,6 +1,6 @@
-<img src="./orbit.svg" width="100%" alt="Zhang Luolin · Lin100101 · Software Engineering">
+<img src="./orbit.svg" width="100%" alt="Linova · Lin100101 · Software Engineering">
 
-你好，我是 **Luolin**，一名软件工程专业的学生。我喜欢在自己的电脑上跑小模型，也喜欢把学习时遇到的麻烦写成小工具。
+你好，我是 **Linova**，一名软件工程专业的学生。我喜欢在自己的电脑上跑小模型，也喜欢把学习时遇到的麻烦写成小工具。
 
 ### 最近在做的实验
 
